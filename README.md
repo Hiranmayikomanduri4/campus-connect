@@ -4,10 +4,7 @@
 
 It provides a convenient way to access campus information, communicate with different stakeholders, manage activities, and improve the overall campus experience.
 
-## 🌐 Live Demo
 
-**Campus Connect:**
-https://campus-connect-m9xasq5dc-hiranmayikomanduri-8629s-projects.vercel.app
 
 ## 🐙 GitHub Repository
 
