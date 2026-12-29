@@ -4,7 +4,8 @@
 
 It provides a convenient way to access campus information, communicate with different stakeholders, manage activities, and improve the overall campus experience.
 
-
+## Live deployment link
+campus-connect-sandy-ten.vercel.app
 
 ## 🐙 GitHub Repository
 
@@ -241,7 +242,7 @@ Campus Connect was developed as a hackathon project with the goal of creating a 
 ### Project Links
 
 🌐 **Live Demo:**
-https://campus-connect-m9xasq5dc-hiranmayikomanduri-8629s-projects.vercel.app
+campus-connect-sandy-ten.vercel.app
 
 🐙 **GitHub:**
 https://github.com/Hiranmayikomanduri4/campus-connect
